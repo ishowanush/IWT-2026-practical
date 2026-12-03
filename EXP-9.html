@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara Student Portal - Unified Dashboard</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #eef2ff;
+            color: #263238;
+        }
+
+        header {
+            background: linear-gradient(120deg, #283593, #5e35b1);
+            color: white;
+            padding: 1.5rem 3rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav {
+            background: #ffffff;
+            padding: 1rem 2rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        nav a {
+            color: #3949ab;
+            text-decoration: none;
+            margin-right: 1.5rem;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #e65100;
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 2.5rem auto;
+            padding: 0 1rem;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(40,53,147,0.10);
+            border-top: 4px solid #5e35b1;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(40,53,147,0.18);
+        }
+
+        .alert-success {
+            background: #e0f2f1;
+            border: 1px solid #80cbc4;
+            padding: 1.2rem;
+            margin-bottom: 2rem;
+            color: #00695c;
+            border-radius: 10px;
+        }
+
+        .btn-primary {
+            background: #3949ab;
+            color: white;
+            border: none;
+            padding: 0.7rem 1.3rem;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 0.95rem;
+        }
+
+        .btn-primary:hover {
+            background: #e65100;
+        }
+
+        footer {
+            background: #283593;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div>
+            <h2>Chitkara Student Portal</h2>
+            <small>Session 2026 - First Semester</small>
+        </div>
+
+        <div>
+            <span>Welcome, <strong>Anush Sharma</strong> (BE-CSE)</span>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#attendance">Attendance</a>
+        <a href="#grades">Examinations</a>
+        <a href="#fees">Fee Services</a>
+        <a href="#support">Grievance / Support</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="alert-success" role="alert">
+            <strong>Success:</strong> Your IWT Practical Lab Slot has been confirmed for Friday, 10:00 AM.
+        </div>
+
+        <div class="card-grid">
+
+            <div class="card">
+                <h3>Academic Attendance</h3>
+                <p>Overall Cumulative Attendance: <strong>92.4%</strong></p>
+                <p>Status: <span style="color: green; font-weight: bold;">Eligible for Examination</span></p>
+                <button class="btn-primary">View Detailed Log</button>
+            </div>
+
+            <div class="card">
+                <h3>Continuous Assessments (CAT)</h3>
+                <p>CAT-1 Assessment Score: <strong>28/30</strong></p>
+                <p>Upcoming: CAT-2 evaluation commences in 3 weeks.</p>
+                <button class="btn-primary">Check Grade Sheet</button>
+            </div>
+
+            <div class="card">
+                <h3>Quick Service Request</h3>
+
+                <form>
+                    <label for="reqType">Request Certificate:</label><br>
+
+                    <select id="reqType" style="width: 100%; padding: 0.7rem; margin: 0.7rem 0;">
+                        <option>Bonafide Certificate</option>
+                        <option>Hostel Clearance</option>
+                        <option>Transcript Verification</option>
+                    </select>
+
+                    <button type="button" class="btn-primary" style="width: 100%;">
+                        Submit Request
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Chitkara University Student Information System. Optimized for accessibility and usability.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Creative Web Design with CSS</title>
+
+    <!-- Linking External CSS -->
+    <link rel="stylesheet" href="EXP-11.css">
+
+    <!-- Internal CSS -->
+    <style>
+        header {
+            background-color: #e67e22;
+            color: white;
+            text-align: center;
+            padding: 2.5rem 1rem;
+        }
+
+        h1 {
+            font-size: 2.3rem;
+            margin: 0;
+            text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.3);
+        }
+
+        p.internal-styled {
+            font-style: italic;
+            text-decoration: underline dotted #e67e22;
+            color: #2980b9;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Explore the Art of Web Design</h1>
+        <p>Understanding Three Ways to Apply CSS Styling</p>
+    </header>
+
+    <main class="external-box">
+
+        <h2>CSS Styling Techniques</h2>
+
+        <!-- Styled via External CSS -->
+        <p class="text-highlight">
+            This paragraph uses External CSS for text formatting and appearance.
+        </p>
+
+        <!-- Styled via Internal CSS -->
+        <p class="internal-styled">
+            This paragraph is designed using Internal CSS written inside the head section.
+        </p>
+
+        <!-- Styled via Inline CSS -->
+        <p style="background-color: #e8f8f5; color: #117864; padding: 12px; border-left: 6px solid #16a085; font-weight: bold;">
+            This paragraph uses Inline CSS through the style attribute.
+        </p>
+
+    </main>
+
+</body>
+</html>

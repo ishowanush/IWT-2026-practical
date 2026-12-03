@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Online Registration Portal</title>
+</head>
+<body>
+    <header>
+        <h2>Chitkara University - Student Portal Registration</h2>
+        <p>Please complete all fields to register your student profile.</p>
+    </header>
+
+    <form action="/submit-registration" method="POST">
+        <!-- Personal Information Fieldset -->
+        <fieldset>
+            <legend>Personal Information</legend>
+            <p>
+                <label for="fullName">Full Name:</label><br>
+                <input type="text" id="fullName" name="fullName" placeholder="Enter your full name">
+            </p>
+            <p>
+                <label for="studentEmail">Email ID:</label><br>
+                <input type="email" id="studentEmail" name="studentEmail" placeholder="e.g. name@chitkara.edu.in">
+            </p>
+            <p>
+                <label for="userPassword">Create Password:</label><br>
+                <input type="password" id="userPassword" name="userPassword">
+            </p>
+            <p>
+                <label>Gender:</label><br>
+                <input type="radio" id="genderMale" name="gender" value="male">
+                <label for="genderMale">Male</label>
+                <input type="radio" id="genderFemale" name="gender" value="female">
+                <label for="genderFemale">Female</label>
+                <input type="radio" id="genderOther" name="gender" value="other">
+                <label for="genderOther">Other</label>
+            </p>
+        </fieldset>
+
+        <!-- Academic Details Fieldset -->
+        <fieldset>
+            <legend>Academic Information</legend>
+            <p>
+                <label for="degreeProgram">Choose Degree Program:</label><br>
+                <select id="degreeProgram" name="degreeProgram">
+                    <option value="">--Select Program--</option>
+                    <option value="be_cse">B.E. Computer Science &amp; Engineering</option>
+                    <option value="be_ece">B.E. Electronics &amp; Communication</option>
+                    <option value="be_me">B.E. Mechanical Engineering</option>
+                    <option value="bca">Bachelor of Computer Applications (BCA)</option>
+                </select>
+            </p>
+            <p>
+                <label>Areas of Technical Interest:</label><br>
+                <input type="checkbox" id="interestWeb" name="interests" value="web_dev">
+                <label for="interestWeb">Web Technologies</label><br>
+                <input type="checkbox" id="interestAI" name="interests" value="ai_ml">
+                <label for="interestAI">Artificial Intelligence &amp; ML</label><br>
+                <input type="checkbox" id="interestCyber" name="interests" value="cybersecurity">
+                <label for="interestCyber">Cyber Security</label><br>
+                <input type="checkbox" id="interestCloud" name="interests" value="cloud">
+                <label for="interestCloud">Cloud Computing</label>
+            </p>
+            <p>
+                <label for="studentAddress">Permanent Residential Address:</label><br>
+                <textarea id="studentAddress" name="studentAddress" rows="4" cols="40" placeholder="Enter complete address with PIN code..."></textarea>
+            </p>
+        </fieldset>
+        <!-- Action Buttons -->
+        <p> <input type="submit" value="Register Now">
+            <input type="reset" value="Clear Form">   </p>
+    </form>
+</body>
+</html>

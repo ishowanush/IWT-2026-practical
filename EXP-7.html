@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced Validated Student Registration Form</title>
+</head>
+<body>
+    <header>
+        <h2>Chitkara University - Validated Registration Portal</h2>
+        <p>All fields marked with an asterisk (*) are strictly mandatory.</p>
+    </header>
+    <form action="/process-validated-reg" method="POST">
+        <fieldset>
+            <legend>Validated Candidate Credentials</legend>
+                        <!-- Full Name Validation -->
+            <p>
+                <label for="vName">Full Name * (Letters only, 3 to 40 characters):</label><br>
+                <input type="text" id="vName" name="vName" required minlength="3" maxlength="40" pattern="^[A-Za-z\s]+$" title="Name must contain only alphabets and spaces.">
+            </p>
+            <!-- Roll Number Validation -->
+            <p>
+                <label for="vRoll">Roll Number * (10 Digits):</label><br>
+                <input type="text" id="vRoll" name="vRoll" required pattern="^[0-9]{10}$" title="Roll Number must be exactly 10 numeric digits.">
+            </p>
+            <!-- Institutional Email Validation -->
+            <p>
+                <label for="vEmail">University Email * (@chitkara.edu.in required):</label><br>
+                <input type="email" id="vEmail" name="vEmail" required pattern="^[a-zA-Z0-9._%+-]+@chitkara\.edu\.in$" title="Please use your official @chitkara.edu.in email address.">
+            </p>
+            <!-- Age Range Validation -->
+            <p>
+                <label for="vAge">Age * (Must be between 16 and 30):</label><br>
+                <input type="number" id="vAge" name="vAge" required min="16" max="30">
+            </p>
+            <!-- Mobile Phone Validation -->
+            <p>
+                <label for="vPhone">Contact Number * (10-digit Indian Mobile):</label><br>
+                <input type="tel" id="vPhone" name="vPhone" required pattern="^[6-9][0-9]{9}$" title="Enter a valid 10-digit mobile number starting with 6, 7, 8, or 9.">
+            </p>
+            <!-- CGPA / Percentage Validation -->
+            <p>
+                <label for="vMarks">12th Standard Marks Percentage * (0.0 to 100.0):</label><br>
+                <input type="number" id="vMarks" name="vMarks" step="0.01" min="0" max="100" required>
+            </p>
+            <!-- Date of Birth Validation -->
+            <p>
+                <label for="vDob">Date of Birth *:</label><br>
+                <input type="date" id="vDob" name="vDob" required min="1995-01-01" max="2010-12-31">
+            </p>
+            <!-- Strong Password Validation -->
+            <p>
+                <label for="vPass">Password * (Min 8 characters, 1 digit, 1 uppercase, 1 special character):</label><br>
+                <input type="password" id="vPass" name="vPass" required minlength="8" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[@#$%^&+=!]).{8,}" title="Password must contain at least 8 characters, including upper and lower case letters, a number, and a special symbol.">
+            </p>
+        </fieldset>
+        <p>
+            <button type="submit">Submit Validated Form</button>
+            <button type="reset">Reset</button>
+        </p>
+    </form>
+</body>
+</html>

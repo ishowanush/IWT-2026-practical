@@ -1,0 +1,27 @@
+
+body {
+    background-color: #fffaf0;
+    color: #34495e;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+    padding: 0;
+}
+
+.external-box {
+    background-color: #ffffff;
+    border: 2px solid #e67e22;
+    border-radius: 15px;
+    padding: 2rem;
+    margin: 30px auto;
+    max-width: 800px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+}
+
+.text-highlight {
+    color: #8e44ad;
+    font-weight: bold;
+    text-transform: capitalize;
+    letter-spacing: 1.5px;
+}
